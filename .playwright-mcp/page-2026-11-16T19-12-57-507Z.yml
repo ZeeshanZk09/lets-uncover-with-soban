@@ -1,0 +1,304 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - banner [ref=f4e3]:
+      - generic [ref=f4e4]:
+        - link "LU Lets Uncover" [ref=f4e6] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f4e7]: LU
+          - generic [ref=f4e9]: Lets Uncover
+        - navigation [ref=f4e10]:
+          - generic [ref=f4e11]:
+            - link "Courses" [ref=f4e12] [cursor=pointer]:
+              - /url: /courses
+            - link "Instructors" [ref=f4e13] [cursor=pointer]:
+              - /url: /instructors
+            - link "Success Stories" [ref=f4e14] [cursor=pointer]:
+              - /url: /success-stories
+            - link "Blog" [ref=f4e15] [cursor=pointer]:
+              - /url: /blog
+            - link "About" [ref=f4e16] [cursor=pointer]:
+              - /url: /about
+            - link "Contact" [ref=f4e17] [cursor=pointer]:
+              - /url: /contact
+          - generic [ref=f4e18]:
+            - button "Search" [ref=f4e19]
+            - link [ref=f4e23] [cursor=pointer]:
+              - /url: /courses
+              - button "Explore Courses" [ref=f4e24]
+            - link [ref=f4e25] [cursor=pointer]:
+              - /url: /login
+              - button "Sign in" [ref=f4e26]
+    - main [ref=f4e27]:
+      - generic [ref=f4e29]:
+        - generic [ref=f4e30]:
+          - text: Skill Accelerator
+          - heading "Browse All Courses & Certifications" [level=1] [ref=f4e31]
+          - paragraph [ref=f4e32]: Learn directly from Pakistan's leading practitioners. Practical methodologies, hands-on assignments, and verified certificates.
+        - generic [ref=f4e33]:
+          - generic [ref=f4e34]:
+            - textbox "Search courses by skill or title..." [ref=f4e40]
+            - generic [ref=f4e41]:
+              - combobox "Sort courses" [ref=f4e42]:
+                - option "Featured" [selected]
+                - option "Newest"
+                - 'option "Price: Low to High"'
+                - 'option "Price: High to Low"'
+                - option "Rating"
+              - button "Filters" [ref=f4e43]
+          - paragraph [ref=f4e47]: Showing 12 of 16 courses
+          - generic [ref=f4e48]:
+            - generic [ref=f4e49]:
+              - generic [ref=f4e50]:
+                - generic:
+                  - img "Client Hunting Methodology"
+                  - generic [ref=f4e51]: Beginner
+              - generic [ref=f4e53]:
+                - generic [ref=f4e54]:
+                  - generic [ref=f4e55]: "4.9"
+                  - generic [ref=f4e59]: (101)
+                - heading "Client Hunting Methodology" [level=3] [ref=f4e60]
+                - paragraph [ref=f4e61]: Learn how to find and win high-paying clients on Fiverr, Upwork, and through direct outreach.
+                - generic [ref=f4e62]:
+                  - generic [ref=f4e63]: 3h 55m
+                  - generic [ref=f4e66]: 1137 students
+              - generic [ref=f4e67]: Rs 2,499
+            - generic [ref=f4e70]:
+              - generic [ref=f4e71]:
+                - generic:
+                  - img "SEO Content Strategy 2026"
+                  - generic [ref=f4e72]: Intermediate
+              - generic [ref=f4e74]:
+                - generic [ref=f4e75]:
+                  - generic [ref=f4e76]: "4.89"
+                  - generic [ref=f4e80]: (210)
+                - heading "SEO Content Strategy 2026" [level=3] [ref=f4e81]
+                - paragraph [ref=f4e82]: "Modern SEO: topic clusters, search intent, and content that ranks."
+                - generic [ref=f4e83]:
+                  - generic [ref=f4e84]: 2h 55m
+                  - generic [ref=f4e87]: 8450 students
+              - generic [ref=f4e88]: Rs 3,799
+            - generic [ref=f4e91]:
+              - generic [ref=f4e92]:
+                - generic:
+                  - img "Google Ads Mastery"
+                  - generic [ref=f4e93]:
+                    - generic [ref=f4e94]: Intermediate
+                    - generic [ref=f4e95]: Sale
+              - generic [ref=f4e96]:
+                - generic [ref=f4e97]:
+                  - generic [ref=f4e98]: "4.85"
+                  - generic [ref=f4e102]: (78)
+                - heading "Google Ads Mastery" [level=3] [ref=f4e103]
+                - paragraph [ref=f4e104]: Run profitable search and display campaigns with Google Ads from setup to optimization.
+                - generic [ref=f4e105]:
+                  - generic [ref=f4e106]: 3h 0m
+                  - generic [ref=f4e109]: 642 students
+              - generic [ref=f4e111]:
+                - generic [ref=f4e112]: Rs 3,499
+                - generic [ref=f4e113]: Rs 4,999
+            - generic [ref=f4e114]:
+              - generic [ref=f4e115]:
+                - generic:
+                  - img "YouTube Business Course"
+                  - generic [ref=f4e116]: Beginner
+              - generic [ref=f4e118]:
+                - generic [ref=f4e119]:
+                  - generic [ref=f4e120]: "4.91"
+                  - generic [ref=f4e124]: (87)
+                - heading "YouTube Business Course" [level=3] [ref=f4e125]
+                - paragraph [ref=f4e126]: Start, grow, and monetize a YouTube channel from zero to income.
+                - generic [ref=f4e127]:
+                  - generic [ref=f4e128]: 3h 20m
+                  - generic [ref=f4e131]: 3890 students
+              - generic [ref=f4e132]: Rs 3,999
+            - generic [ref=f4e135]:
+              - generic [ref=f4e136]:
+                - generic:
+                  - img "Fiverr Methodology 2.0"
+                  - generic [ref=f4e137]: Beginner
+              - generic [ref=f4e139]:
+                - generic [ref=f4e140]:
+                  - generic [ref=f4e141]: "4.87"
+                  - generic [ref=f4e145]: (93)
+                - heading "Fiverr Methodology 2.0" [level=3] [ref=f4e146]
+                - paragraph [ref=f4e147]: Rank and sell services on Fiverr with a proven gig optimization system.
+                - generic [ref=f4e148]:
+                  - generic [ref=f4e149]: 2h 20m
+                  - generic [ref=f4e152]: 1540 students
+              - generic [ref=f4e153]: Rs 2,799
+            - generic [ref=f4e156]:
+              - generic [ref=f4e157]:
+                - generic:
+                  - img "AI and Automation for Productivity"
+                  - generic [ref=f4e158]:
+                    - generic [ref=f4e159]: Beginner
+                    - generic [ref=f4e160]: Sale
+              - generic [ref=f4e161]:
+                - generic [ref=f4e162]:
+                  - generic [ref=f4e163]: "4.84"
+                  - generic [ref=f4e167]: (64)
+                - heading "AI and Automation for Productivity" [level=3] [ref=f4e168]
+                - paragraph [ref=f4e169]: Use AI tools and automation to reclaim time and work more efficiently.
+                - generic [ref=f4e170]:
+                  - generic [ref=f4e171]: 2h 10m
+                  - generic [ref=f4e174]: 1780 students
+              - generic [ref=f4e176]:
+                - generic [ref=f4e177]: Rs 1,999
+                - generic [ref=f4e178]: Rs 2,999
+            - generic [ref=f4e179]:
+              - generic [ref=f4e180]:
+                - generic:
+                  - img "Digital Products Business"
+                  - generic [ref=f4e181]:
+                    - generic [ref=f4e182]: Beginner
+                    - generic [ref=f4e183]: Sale
+              - generic [ref=f4e184]:
+                - generic [ref=f4e185]:
+                  - generic [ref=f4e186]: "4.83"
+                  - generic [ref=f4e190]: (44)
+                - heading "Digital Products Business" [level=3] [ref=f4e191]
+                - paragraph [ref=f4e192]: Build and sell readymade digital products without inventory or shipping.
+                - generic [ref=f4e193]:
+                  - generic [ref=f4e194]: 2h 45m
+                  - generic [ref=f4e197]: 720 students
+              - generic [ref=f4e199]:
+                - generic [ref=f4e200]: Rs 2,499
+                - generic [ref=f4e201]: Rs 3,499
+            - generic [ref=f4e202]:
+              - generic [ref=f4e203]:
+                - generic:
+                  - img "Upwork Methodology Series"
+                  - generic [ref=f4e204]: Beginner
+              - generic [ref=f4e206]:
+                - generic [ref=f4e207]:
+                  - generic [ref=f4e208]: "4.82"
+                  - generic [ref=f4e212]: (71)
+                - heading "Upwork Methodology Series" [level=3] [ref=f4e213]
+                - paragraph [ref=f4e214]: Win clients and build a sustainable Upwork freelancing career.
+                - generic [ref=f4e215]:
+                  - generic [ref=f4e216]: 2h 35m
+                  - generic [ref=f4e219]: 1280 students
+              - generic [ref=f4e220]: Rs 2,699
+            - generic [ref=f4e223]:
+              - generic [ref=f4e224]:
+                - generic:
+                  - img "Email Marketing Mastery"
+                  - generic [ref=f4e225]: Beginner
+              - generic [ref=f4e227]:
+                - generic [ref=f4e228]:
+                  - generic [ref=f4e229]: "4.8"
+                  - generic [ref=f4e233]: (54)
+                - heading "Email Marketing Mastery" [level=3] [ref=f4e234]
+                - paragraph [ref=f4e235]: Build email lists, write campaigns that convert, and automate your email marketing.
+                - generic [ref=f4e236]:
+                  - generic [ref=f4e237]: 2h 30m
+                  - generic [ref=f4e240]: 890 students
+              - generic [ref=f4e241]: Rs 2,999
+            - generic [ref=f4e244]:
+              - generic [ref=f4e245]:
+                - generic:
+                  - img "WordPress Website Creation"
+                  - generic [ref=f4e246]: Beginner
+              - generic [ref=f4e248]:
+                - generic [ref=f4e249]:
+                  - generic [ref=f4e250]: "4.79"
+                  - generic [ref=f4e254]: (112)
+                - heading "WordPress Website Creation" [level=3] [ref=f4e255]
+                - paragraph [ref=f4e256]: Build professional websites with WordPress, from setup to launch.
+                - generic [ref=f4e257]:
+                  - generic [ref=f4e258]: 2h 40m
+                  - generic [ref=f4e261]: 2950 students
+              - generic [ref=f4e262]: Rs 2,499
+            - generic [ref=f4e265]:
+              - generic [ref=f4e266]:
+                - generic:
+                  - img "Thumbnail Design Mastery with AI"
+                  - generic [ref=f4e267]: Beginner
+              - generic [ref=f4e269]:
+                - generic [ref=f4e270]:
+                  - generic [ref=f4e271]: "4.78"
+                  - generic [ref=f4e275]: (62)
+                - heading "Thumbnail Design Mastery with AI" [level=3] [ref=f4e276]
+                - paragraph [ref=f4e277]: Create click-worthy thumbnails using graphic design principles and AI tools.
+                - generic [ref=f4e278]:
+                  - generic [ref=f4e279]: 1h 50m
+                  - generic [ref=f4e282]: 512 students
+              - generic [ref=f4e283]: Rs 1,999
+            - generic [ref=f4e286]:
+              - generic [ref=f4e287]:
+                - generic:
+                  - img "Social Media Marketing Essentials"
+                  - generic [ref=f4e288]: Beginner
+              - generic [ref=f4e290]:
+                - generic [ref=f4e291]:
+                  - generic [ref=f4e292]: "4.76"
+                  - generic [ref=f4e296]: (39)
+                - heading "Social Media Marketing Essentials" [level=3] [ref=f4e297]
+                - paragraph [ref=f4e298]: Build brand presence and run campaigns across social platforms.
+                - generic [ref=f4e299]:
+                  - generic [ref=f4e300]: 2h 15m
+                  - generic [ref=f4e303]: 1430 students
+              - generic [ref=f4e304]: Rs 2,499
+          - navigation "Pagination" [ref=f4e308]:
+            - button "Previous" [disabled]
+            - generic [ref=f4e309]: Page 1 of 2
+            - button "Next" [ref=f4e310]
+    - contentinfo [ref=f4e313]:
+      - generic [ref=f4e314]:
+        - generic [ref=f4e315]:
+          - generic [ref=f4e316]:
+            - generic [ref=f4e317]:
+              - generic [ref=f4e318]: LU
+              - generic [ref=f4e320]: Lets Uncover
+            - paragraph [ref=f4e321]: Practical digital-skills education for freelancing, digital marketing, design, and online earning.
+          - generic [ref=f4e322]:
+            - heading "Explore" [level=3] [ref=f4e323]
+            - list [ref=f4e324]:
+              - listitem [ref=f4e325]:
+                - link "Courses" [ref=f4e326] [cursor=pointer]:
+                  - /url: /courses
+              - listitem [ref=f4e327]:
+                - link "Categories" [ref=f4e328] [cursor=pointer]:
+                  - /url: /courses
+              - listitem [ref=f4e329]:
+                - link "Instructors" [ref=f4e330] [cursor=pointer]:
+                  - /url: /instructors
+              - listitem [ref=f4e331]:
+                - link "Success Stories" [ref=f4e332] [cursor=pointer]:
+                  - /url: /success-stories
+              - listitem [ref=f4e333]:
+                - link "Blog" [ref=f4e334] [cursor=pointer]:
+                  - /url: /blog
+          - generic [ref=f4e335]:
+            - heading "Company" [level=3] [ref=f4e336]
+            - list [ref=f4e337]:
+              - listitem [ref=f4e338]:
+                - link "About" [ref=f4e339] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=f4e340]:
+                - link "Contact" [ref=f4e341] [cursor=pointer]:
+                  - /url: /contact
+              - listitem [ref=f4e342]:
+                - link "FAQ" [ref=f4e343] [cursor=pointer]:
+                  - /url: /faq
+              - listitem [ref=f4e344]:
+                - link "Become an Instructor" [ref=f4e345] [cursor=pointer]:
+                  - /url: /become-an-instructor
+          - generic [ref=f4e346]:
+            - heading "Legal" [level=3] [ref=f4e347]
+            - list [ref=f4e348]:
+              - listitem [ref=f4e349]:
+                - link "Privacy Policy" [ref=f4e350] [cursor=pointer]:
+                  - /url: /privacy-policy
+              - listitem [ref=f4e351]:
+                - link "Terms and Conditions" [ref=f4e352] [cursor=pointer]:
+                  - /url: /terms-and-conditions
+              - listitem [ref=f4e353]:
+                - link "DMCA" [ref=f4e354] [cursor=pointer]:
+                  - /url: /dmca
+        - generic [ref=f4e355]:
+          - paragraph [ref=f4e356]: © 2026 Lets Uncover. All rights reserved.
+          - link "LinkedIn" [ref=f4e358] [cursor=pointer]:
+            - /url: "#"
+  - button "Open Next.js Dev Tools" [ref=f4e367] [cursor=pointer]
+  - alert [ref=f4e371]

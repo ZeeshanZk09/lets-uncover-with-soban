@@ -16,6 +16,11 @@ export const metadata: Metadata = {
       "Practical digital-skills education for freelancing, digital marketing, design, and online earning.",
     type: "website",
   },
+  viewport: {
+    width: "device-width",
+    initialScale: 1,
+  },
+  themeColor: "#0f172a",
 };
 
 export default function RootLayout({

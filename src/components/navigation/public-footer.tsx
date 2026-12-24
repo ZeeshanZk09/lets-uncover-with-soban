@@ -109,7 +109,7 @@ export function PublicFooter() {
         </div>
       </div>
 
-      <div className="bg-brand-gold pb-8 text-black">
+      <div className="bg-[#fdaf17] pb-16 text-black">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 py-6 sm:px-6 md:flex-row lg:px-8">
           <Image
             src="/letsuncover_logo.png"

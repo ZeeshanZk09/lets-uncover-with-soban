@@ -1,0 +1,100 @@
+# docker-compose.yml — Lets Uncover
+#
+# Services:
+#   db   — MariaDB 11.8 (restored WordPress database)
+#   app  — Next.js application (standalone production build)
+#
+# Usage:
+#   docker compose up -d              # start both containers
+#   docker compose up -d --build      # rebuild app image then start
+#   docker compose ps                 # check container health
+#   docker compose logs -f app        # follow app logs
+#   docker compose down               # stop & remove containers
+#
+# Environment variables are sourced from .env (gitignored).
+# Copy .env.example to .env and fill in values before starting.
+
+services:
+  # -------------------------------------------------------------------------
+  # Database — MariaDB 11.8 (WordPress restore source)
+  # -------------------------------------------------------------------------
+  db:
+    image: mariadb:11.8
+    container_name: letsuncover-db
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-StrongRootPassword123}
+      MARIADB_DATABASE: ${DB_DATABASE:-letsuncover_restore}
+    ports:
+      - "3307:3306"
+    volumes:
+      # Persist data in the named volume (created manually beforehand)
+      - letsuncover_db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "test -S /run/mysqld/mysqld.sock || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    shm_size: 128m
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - letsuncover
+
+  # -------------------------------------------------------------------------
+  # Application — Next.js (App Router, standalone output)
+  # -------------------------------------------------------------------------
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        DATABASE_URL: ${DATABASE_URL}
+    container_name: letsuncover-app
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: ${DATABASE_URL:-mysql://root:StrongRootPassword123@db:3306/letsuncover_restore}
+      NEXTAUTH_SECRET: ${NEXTAUTH_SECRET:-}
+      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+      PORT: 3000
+      HOSTNAME: "0.0.0.0"
+    env_file:
+      - .env
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:3000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    shm_size: 256m
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - letsuncover
+
+# -------------------------------------------------------------------------
+# Named volumes
+# -------------------------------------------------------------------------
+volumes:
+  letsuncover_db_data:
+    external: true
+
+# -------------------------------------------------------------------------
+# Network
+# -------------------------------------------------------------------------
+networks:
+  letsuncover:
+    driver: bridge

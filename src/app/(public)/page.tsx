@@ -9,6 +9,8 @@ import { TestimonialsSection } from "@/components/sections/testimonials";
 import { LatestArticlesSection } from "@/components/sections/latest-articles";
 import { FAQPreviewSection } from "@/components/sections/faq-preview";
 import { CTASection } from "@/components/sections/cta";
+import { PushNotificationManager } from "@/components/pwa/push-notification-manager";
+import { InstallPrompt } from "@/components/pwa/push-notification-manager";
 
 export const metadata = {
   title: "Lets Uncover — Learn Digital Skills & Freelancing",
@@ -30,6 +32,8 @@ export default function HomePage() {
       <LatestArticlesSection />
       <FAQPreviewSection />
       <CTASection />
+      <PushNotificationManager />
+      <InstallPrompt />
     </>
   );
 }

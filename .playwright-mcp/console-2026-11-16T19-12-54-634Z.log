@@ -31471,3 +31471,138 @@ Import trace:
 [ 3092576ms] [WARNING] Image with src "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&q=80" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
 [ 3093216ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1579468118865-00c903399567%3Fw%3D1200%26q%3D80&w=384&q=75:1
 [ 3093440ms] [LOG] [Fast Refresh] done in 1607ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3702048ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=mfpg-1tpmZ_YjdSyg6VJL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 3703054ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=mfpg-1tpmZ_YjdSyg6VJL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 3704058ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=mfpg-1tpmZ_YjdSyg6VJL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 3705062ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=mfpg-1tpmZ_YjdSyg6VJL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 3706066ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=mfpg-1tpmZ_YjdSyg6VJL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 3711071ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=mfpg-1tpmZ_YjdSyg6VJL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 3716077ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=mfpg-1tpmZ_YjdSyg6VJL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 3721099ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=mfpg-1tpmZ_YjdSyg6VJL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 3726144ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=mfpg-1tpmZ_YjdSyg6VJL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 3731195ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=mfpg-1tpmZ_YjdSyg6VJL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 3736342ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=mfpg-1tpmZ_YjdSyg6VJL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 3741466ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=mfpg-1tpmZ_YjdSyg6VJL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 3838703ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :1
+[ 3838751ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3838814ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1556742502-ec7c0e98565f%3Fw%3D1200%26q%3D80&w=384&q=75:1
+[ 3838815ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1460353581041-429d8a291336%3Fw%3D1200%26q%3D80&w=384&q=75:1
+[ 3838818ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1460925895917-afc63bd292ca%3Fw%3D1200%26q%3D80&w=384&q=75:1
+[ 3838952ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3839283ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1492759377719-e61920b43e03%3Fw%3D1200%26q%3D80&w=384&q=75:1
+[ 3839335ms] [WARNING] Image with src "https://images.unsplash.com/photo-1556742502-ec7c0e98565f?w=1200&q=80" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3839335ms] [WARNING] Image with src "https://images.unsplash.com/photo-1460925895917-afc63bd292ca?w=1200&q=80" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3839335ms] [WARNING] Image with src "https://images.unsplash.com/photo-1460353581041-429d8a291336?w=1200&q=80" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3839335ms] [WARNING] Image with src "https://images.unsplash.com/photo-1492759377719-e61920b43e03?w=1200&q=80" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3839346ms] [WARNING] Image with src "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&q=80" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3839355ms] [WARNING] Image with src "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=1200&q=80" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3839373ms] [WARNING] Image with src "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1200&q=80" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3839388ms] [WARNING] Image with src "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&q=80" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3839518ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3839569ms] [LOG] [Fast Refresh] done in 154ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3840436ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1579468118865-00c903399567%3Fw%3D1200%26q%3D80&w=384&q=75:1
+[ 3847710ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3848376ms] [LOG] [Fast Refresh] done in 767ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3862023ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3862065ms] [LOG] [Fast Refresh] done in 101ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3862152ms] [LOG] [Fast Refresh] done in 101ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3862196ms] [LOG] [Fast Refresh] done in 101ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3862318ms] [LOG] [Fast Refresh] done in 101ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3862451ms] [LOG] [Fast Refresh] done in 101ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3862453ms] [LOG] [Fast Refresh] done in 101ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3862579ms] [LOG] [Fast Refresh] done in 101ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3875330ms] [LOG] [Fast Refresh] done in 12614ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3875375ms] [LOG] [Fast Refresh] done in 12614ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3875484ms] [LOG] [Fast Refresh] done in 12614ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3875594ms] [LOG] [Fast Refresh] done in 12614ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3875735ms] [LOG] [Fast Refresh] done in 12614ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3875960ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3876022ms] [LOG] [Fast Refresh] done in 162ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3884704ms] [LOG] [Fast Refresh] done in 8561ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3884752ms] [LOG] [Fast Refresh] done in 8561ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3884852ms] [LOG] [Fast Refresh] done in 8561ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3885099ms] [LOG] [Fast Refresh] done in 8561ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3885343ms] [LOG] [Fast Refresh] done in 8561ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3885653ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3885711ms] [LOG] [Fast Refresh] done in 158ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3889890ms] [LOG] [Fast Refresh] done in 4069ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3889936ms] [LOG] [Fast Refresh] done in 4069ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3890034ms] [LOG] [Fast Refresh] done in 4069ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3890035ms] [LOG] [Fast Refresh] done in 4069ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3890151ms] [LOG] [Fast Refresh] done in 4069ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3892410ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3892447ms] [LOG] [Fast Refresh] done in 136ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3908179ms] [LOG] [Fast Refresh] done in 15859ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3909546ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1492759377719-e61920b43e03%3Fw%3D1200%26q%3D80&w=384&q=75:1
+[ 3909559ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1579468118865-00c903399567%3Fw%3D1200%26q%3D80&w=384&q=75:1
+[ 3910329ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1556742502-ec7c0e98565f%3Fw%3D1200%26q%3D80&w=384&q=75:1
+[ 3910334ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1460353581041-429d8a291336%3Fw%3D1200%26q%3D80&w=384&q=75:1
+[ 3910341ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1460925895917-afc63bd292ca%3Fw%3D1200%26q%3D80&w=384&q=75:1
+[ 3920293ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3920306ms] [LOG] [Fast Refresh] done in 11ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3920522ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3920532ms] [LOG] [Fast Refresh] done in 112ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3927082ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3928983ms] [LOG] [Fast Refresh] done in 1995ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3929203ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3929771ms] [LOG] [Fast Refresh] done in 668ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3931084ms] [WARNING] Image with src "http://localhost:3000/letsuncover_logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3963751ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3963848ms] [LOG] [Fast Refresh] done in 146ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3964002ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3964005ms] [LOG] [Fast Refresh] done in 105ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3976966ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 3976981ms] [LOG] [Fast Refresh] done in 49ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:767
+[ 4015878ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4015890ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4016384ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4016397ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4016886ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4016898ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4017389ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4017400ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4017890ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4017902ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4018402ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4018421ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4018917ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4018932ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4019420ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4019434ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4019931ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4019942ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4020440ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4020451ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4020947ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4020958ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4021462ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4021471ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4021973ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4021984ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4022480ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4022494ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4022693ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=OB7924ejiqXoVE_zWMA43' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 4022997ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4023033ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4023515ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4023569ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4023708ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=OB7924ejiqXoVE_zWMA43' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 4024041ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4024113ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4024614ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4024666ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4024785ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=OB7924ejiqXoVE_zWMA43' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 4025172ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4025219ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4025795ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4025806ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4026199ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=OB7924ejiqXoVE_zWMA43' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 4026375ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4026834ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4027028ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4027511ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=OB7924ejiqXoVE_zWMA43' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[ 4027845ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4028216ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4028558ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4028989ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1
+[ 4029319ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:38669/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ :1

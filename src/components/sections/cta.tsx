@@ -17,14 +17,10 @@ export function CTASection() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="w-full sm:w-auto">
-                <Link href={ROUTES.public.courses}>
-                  Explore Courses
-                </Link>
+                <Link href={ROUTES.public.courses}>Explore Courses</Link>
               </Button>
               <Button variant="outline" asChild size="lg" className="w-full sm:w-auto">
-                <Link href={ROUTES.auth.register}>
-                  Create free account
-                </Link>
+                <Link href={ROUTES.auth.register}>Create free account</Link>
               </Button>
             </div>
           </div>
